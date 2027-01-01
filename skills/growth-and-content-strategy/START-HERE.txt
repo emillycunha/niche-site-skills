@@ -1,0 +1,25 @@
+04    /    GROWTH & CONTENT STRATEGY
+Emilly Humphress
+
+Start with the next decision a buyer needs to make. You may get a page brief, a repair order or a recommendation to wait. A week with no new articles can still move the project forward.
+
+Use the growth-and-content-strategy skill, attach SKILL.md or paste Master-Prompt.txt. Choose one format.
+
+Attach the latest approved project record if you have one. Add relevant audit findings, a page list, buyer questions or a recent export. You can also begin with a short description of your offer.
+
+START WITH THIS MESSAGE
+
+“AUTO. Help me choose the one change that matters most. Ask one question at a time. Show what to protect, how the work fits my next four weeks and how I’ll know whether it worked.”
+
+FOR A SMALLER JOB
+
+MAP       “Which questions belong on the same page? Give me the paths and exact links.”
+SPRINT    “Plan the next four weeks around the agreed priority within my time and cash limits.”
+BRIEF     “BRIEF U01. Prepare one brief for the approved opportunity and flag missing proof.”
+REVIEW    “Compare our original test rule with the results. What should we do next?”
+
+Use your own page ID in place of U01. The coach should stop at the brief or work order. When a brief is approved, take it to Step 2, Plan and Check Content. Ask for a brief review first. Request a draft separately after closing any evidence gaps.
+
+At the end of the session, take the proposed 00 UPDATE to Project Context. Save the revised record after you approve the changes. A new idea does not become a completed task just because it is in the calendar.
+
+Open Example.txt for an example where the best move is to change one link and publish zero articles.

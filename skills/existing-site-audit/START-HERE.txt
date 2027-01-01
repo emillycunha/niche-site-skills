@@ -1,0 +1,48 @@
+STEP 3    /    EXISTING SITE AUDIT
+Emilly Humphress
+
+You can start here with a site you already own. You don’t need to complete the first two steps.
+
+Open Master-Prompt.txt and paste the entire file into a fresh chat. Or attach it with this request.
+
+“Run this audit one question at a time. Help me decide what to protect, which page to work on first and why.”
+
+Start with the public address and the result you want over the next 90 days. A previous launch note is helpful if you have one. If the assistant cannot open a site, give it a screenshot or a copy of the key buying journey.
+
+CHOOSE A SHORTER INTERVIEW
+
+Use existing-site-audit for the full interview. For a shorter task, use the corresponding skill folder below or paste its Master-Prompt.txt into a chat.
+
+1   Explain the change       diagnose-site-performance
+    Find where traffic, buyer actions or income began to change.
+
+2   Review existing pages    prioritize-existing-pages
+    Decide what to protect, improve, expand, consolidate or investigate.
+
+3   Compare visibility       compare-site-visibility
+    Check competitors, link opportunities and whether AI answers cite your work.
+
+4   Recheck results          recheck-site-audit
+    Test the original diagnosis against what actually changed.
+
+BRING WHAT YOU HAVE
+
+Start small. A public review can reveal a hard-to-find offer or a confusing button. It cannot establish how much the site earns or whether traffic has fallen.
+
+For a performance review, start with search results for the latest 28 complete days and the previous 28. Include separate reports for pages, queries and dates. For one specific question, filter to that query before exporting the page list. Label all exports with dates, time zone, market, device and filters.
+
+For a money question, add the same dates by landing path and channel, eligible sessions, visits with a primary action, approved outcomes, pending or rejected outcomes, refunds, net income, direct costs and cash received. If you use the launch tracker, start with the relevant rows from Weekly and Experiments.
+
+For a decline, bring up to 12–16 months of weekly trends if available. Add the dates of changes to templates, offers, reporting, redirects or availability. A sitemap, page list, internal links, indexing records, referral sources and lost links can help narrow the cause. Share only the data that matters to this review.
+
+Remove credentials, customer details, individual messages and identifying fields. Use the same anonymous IDs across files. Keep the private lookup key on your device.
+
+KEEP YOUR RESULTS
+
+Ask for “quick check” for a first look, “decide now” for a provisional call or “pause” to save your place. Copy the final baseline and page register into your own records. Audit-Record.txt is an optional blank copy. Keep each review dated. For the next review, bring the prior note, what actually went live and comparable new results.
+
+Try “Recheck my saved baseline. Separate the effects of traffic, conversion and payout. Tell me what changed your mind and give me the single next action.”
+
+USING YOUR PROJECT RECORD
+
+Attach your latest approved 00 Project Context copy with this interview if you have one. Give 04 Growth & Content Strategy the verified baseline, protected paths, open tests, buyer question and best opportunity if no urgent blocker remains. Otherwise name the immediate diagnostic or repair and delay expansion. A proposed repair is still a proposal. At the end, review the proposed changes in 00 with UPDATE. Use APPLY only for the items you approve. Save the new revision before the next chat.

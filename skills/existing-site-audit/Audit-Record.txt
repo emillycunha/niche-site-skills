@@ -1,0 +1,47 @@
+EXISTING SITE AUDIT RECORD
+Emilly Humphress
+
+Keep a dated copy with the original reports. Use anonymous IDs in shared copies.
+Mark missing evidence as unknown. Record a measured zero as 0.
+
+SITE AND SCOPE
+Site ID and audit date
+Buyer, country and language
+90-day objective and paid outcome
+Review mode, pages reviewed and known inventory
+Current and previous complete dates, prior-year dates if useful
+Time zone, currency, filters and channel definitions
+Approval or refund window and tracking limitations
+
+SOURCE REGISTER    /    One row per source
+Source ID | report and filters | period | date checked | usable rows | limitation
+
+BASELINE    /    One row per metric
+Metric | current | prior | change | prior year | counts or units | source | caveat
+
+PAGE DECISIONS    /    One row per reviewed path
+Page ID | role | task | evidence and date | value or proxy | decision | treatment | confidence | guardrail | next check
+
+VISIBILITY    /    Repeat the same questions and conditions
+Question ID | wording | date | market | device | method | answer shown | mention | recommendation | cited path | accuracy | evidence ID
+
+DECISION
+Business and search direction
+What to protect and why
+First path and strongest evidence
+Leading explanation, confidence and alternative
+Check that separates them
+What should wait and why
+
+TEST AND RECHECK
+Proposed change and owner role
+Implementation evidence and actual release date
+Test and unchanged comparison groups
+Starting value, success and failure rules
+Time and spending limits, guardrail and rollback
+First 48 hours
+Days 3–14
+Day 30 check
+Day 60 check
+Day 90 decision
+Open question, next action and review date

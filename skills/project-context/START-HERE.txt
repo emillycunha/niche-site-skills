@@ -1,0 +1,30 @@
+00    /    PROJECT CONTEXT
+Emilly Humphress
+
+Keep one approved record for each project. You can start with an idea, the notes you already have or a previous audit. You never have to fill in the tables on your own.
+
+FIRST SESSION
+
+1. Copy SKILL.md to your private project folder and name the copy 00-PROJECT-CONTEXT.md. Keep the original blank.
+2. Attach your copy and any relevant notes. Send this message.
+
+“SETUP. Build my project record from what I’ve shared. Ask me one question at a time. Show me the next action and what you still need to verify.”
+
+3. Read the proposed record. Correct anything that is wrong. Use your own project ID in the approval. For example, if your project is P01 and the draft is v0, say “APPLY the proposed P01 setup against v0 as v1.”
+4. Keep the complete approved file. If you receive only a replacement block, replace everything between and including the two PROJECT RECORD markers. Keep the instructions above it. Check that the project ID and new revision match before saving. Keep the previous version in your private archive.
+
+NEXT SESSION
+
+Attach the latest approved copy. Say “RESUME. What changed, what needs to stay protected and what should I do next?”
+
+After working on a task, use UPDATE to see a proposed change list. Approve only the items you agree with. For example, “APPLY only the proposed S04 and D02 changes to P01 v1.” The assistant should return v2. If you have already saved a newer revision, reconcile the differences first.
+
+For a new chat, say “HANDOFF. Give me the shortest note that lets someone else continue safely.” Bring the note and the current approved record together.
+
+OTHER WAYS TO START
+
+Paste Master-Prompt.txt into a text-only chat or use the project-context skill. Keep your private project record separate from the reusable skill.
+
+PRIVACY
+
+Use anonymous references for places, partners and projects in shared material. Store the lookup key and original reports privately. Leave out credentials, customer records and confidential messages. A prompt cannot remember a file across chats unless you provide it again or your assistant can access the saved copy.

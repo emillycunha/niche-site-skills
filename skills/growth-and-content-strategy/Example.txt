@@ -1,0 +1,33 @@
+04    /    A FOUR-WEEK EXAMPLE
+Emilly Humphress
+
+When the answer is to publish nothing
+
+This fictional project continues the balcony watering example. The owner has four hours a week and no extra cash budget. The goal is to help a renter find a kit that can water six pots for a week.
+
+WHAT WE LEARNED
+
+A buyer can estimate water capacity at /reservoir-check/ but has no clear way to compare suitable kits afterward. The existing comparison at /compare-kits/ already answers the purchase question. The owner wants to keep the comparison and order of sellers unchanged.
+
+THE DECISION
+
+Update the checker only. After a verified match, place “Compare the kits and their water capacity” directly below the result. Link to /compare-kits/. Confirm that the matching kit really is listed. If nothing fits, say so. If daily flow is unknown, ask the buyer to measure it. Avoid claiming that the comparison is filtered unless it actually is.
+
+THE SCHEDULE
+
+Week 1    4 hours    Check eligibility, examine current session paths and collect the baseline. Agree on the decision rule before changing anything.
+Week 2    4 hours    Plan two hours for the approved change, one hour for phone and tracking checks, and one hour to confirm the actual release and document how to undo it.
+Week 3    4 hours    Check records, observe two independent users and confirm what the seller’s report can attribute. Exclude test visits from results.
+Week 4    4 hours    Compare eligible groups, inspect settled results and decide when to review outstanding approvals. Keep unrelated changes away from the test.
+
+Total planned work is 16 hours, no additional cash, one updated tool and zero new articles. The owner’s time still has value.
+
+WHAT TO MEASURE
+
+Compare the share of eligible checker sessions that reach the guide before and after release. A new button has no prior click history. Count visits that reached the guide by any route in both periods. Preserve accurate no-match results. Roll back if an unsuitable kit is presented as a match.
+
+Use approved contribution per eligible session as the commercial test only when the reports connect the checker visit to the outcome. If they identify only the guide, report the narrower result. Keep approvals pending until the window closes.
+
+A SEPARATE COST EXAMPLE
+
+Suppose an edit costs $150 and there are 800 eligible visits per month. A move from 1% to 1.5% paid conversion is a hypothetical gain of 0.5 percentage points. That’s four more approvals per month. At $25 net contribution each, the gain would be $100 before the editing cost. Six additional approvals recover the cost. After one month at that assumed rate, the test would still be $50 short. A longer horizon or a cheaper test could change the decision.

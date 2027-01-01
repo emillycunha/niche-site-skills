@@ -1,0 +1,61 @@
+STEP 2    /    NICHE SITE LAUNCH
+Emilly Humphress
+
+What’s the smallest way to help one buyer make a good decision and verify that you get paid?
+
+Start with Master-Prompt.txt. Paste it into a chat with your saved Step 1 note, or attach it and send the line below.
+
+“Use this file to guide my launch. Read my notes first. Ask one question at a time.”
+
+No notes yet? Describe one purchase and the evidence you have. If you’re already live, say how long the offer has been available. You can enter at any milestone.
+
+YOUR FIRST SESSION
+
+Expect a short plan showing who pays, the minimum return you need, what belongs in the first release and five tasks in order. If payment still needs proof, you’ll start with the smallest check that can settle it. The coach pauses after the first content brief so you can approve or change it.
+
+CHOOSE ONE ROUTE
+
+Use launch-niche-site for the full interview. For just one part, use the corresponding skill folder below or paste its Master-Prompt.txt into a chat.
+
+1   Confirm the offer                 confirm-niche-offer
+    Check the terms, calculate the minimum return and prepare a partner inquiry.
+
+2   Map and audit search             audit-niche-search
+    Pick the first buyer journey or diagnose what people actually find.
+
+3   Plan and check content           prepare-niche-content
+    Ask for a brief, a draft from an approved brief or a check of existing copy.
+
+4   Check launch and reach buyers    check-niche-launch
+    Verify that an action can lead to payment and plan a first traffic test.
+
+5   Review the first 90 days         review-niche-growth
+    Check weekly numbers, diagnose a weak step and decide where to invest next.
+
+Try “quick check” for up to three questions, “pause” for a note to carry into another chat or “decide now” for the best answer the evidence supports.
+
+YOUR FIRST 90 DAYS
+
+Days 1–2     Confirm who pays and what the buyer still needs to know.
+Days 2–3     Sketch the fewest useful destinations and how they connect.
+Days 3–5     Check ownership, setup, access, disclosures and measurement.
+Days 5–7     Prepare the buying guide, one useful resource and the home introduction.
+Day 7        Test the whole journey. Move the date if a critical check fails.
+Days 8–14    Observe real buyers and try one permitted way to reach them.
+Days 15–30   Fix the most costly problem before adding another topic.
+Days 31–60   Repeat the same observations and choose one change to test.
+Days 61–90   Read the results, reconcile money and set the next limit.
+
+The dates help you schedule work. Revenue and visibility may take longer. Keep a copy of the short progress note after each session.
+
+OPTIONAL TRACKER
+
+Use 90-Day-Tracker.xlsx locally. The Weekly tab takes one row per week, starting path and traffic channel. Use one currency per workbook, exclude tests and enter zero only for a measured zero. Record pending approvals separately. Update the original row when outcomes settle. The shaded formula columns calculate action rate and contribution per qualified visit. Set the approval window to Closed and enter 0 in Pending when the group has settled. Record fixed costs separately and subtract them once when reviewing a complete period.
+
+Use Pages to map each buyer task, Partners for payment terms, Visibility to repeat search checks, Distribution for real outreach results and Experiments to record the rule before a test. Keep identifying details and original links in private notes. Share only the rows needed for your next decision.
+
+For a worked example, open Example.txt. You can also use every interview without a workbook.
+
+USING YOUR PROJECT RECORD
+
+Attach your latest approved 00 Project Context copy with this interview if you have one. Use 03 Existing Site Audit for an unexplained drop or unreliable measurements. When the journey works and there is a usable baseline, send one buyer decision to 04 Growth & Content Strategy. Carry offer terms, the actual page states, trial limits and settled visits or outcomes. Leave planned tasks out of implementation history. At the end, review the proposed changes in 00 with UPDATE. Use APPLY only for the items you approve. Save the new revision before the next chat.

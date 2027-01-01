@@ -1,0 +1,39 @@
+STEP 2    /    A SMALL LAUNCH EXAMPLE
+Emilly Humphress
+
+Will the plants survive a week away?
+
+This fictional example continues the garden conversation from Step 1. All figures are illustrations. Use your own evidence before making a decision.
+
+A renter has six balcony pots, no outdoor tap and a seven-day trip ahead. Most kits list the number of outlets. The buyer also needs to know whether the water supply will last.
+
+A FIRST CONVERSATION
+
+You     I want to compare watering kits. I can borrow two and have four hours a week.
+Coach   The kit’s outlet count tells us which pots it can reach. What can you measure that the box doesn’t tell the buyer?
+You     I could record how much water each outlet delivers in a day.
+Coach   That could help someone size their reservoir. What would earn you money if they used your comparison?
+
+THE MONEY
+
+Assume a $300 monthly profit goal, $60 in fixed costs, 1,200 qualified monthly visits and $12 per approved sale. Assume no extra variable costs. You need $360 per month, or $0.30 per visit. That’s 30 approved sales, or 2.5% of qualified visits. At 600 visits the same goal requires 5%. Before expanding, confirm the terms and whether the smaller audience can support that rate.
+
+THE SHORTEST USEFUL JOURNEY
+
+/                       Help the renter choose between checking water capacity and comparing kits.
+/compare-kits/          Compare outlet control, measured flow when available and trade-offs. Make paid relationships clear before the seller link.
+/reservoir-check/       Estimate the water needed for the trip and link back to compatible options.
+
+If “How do I measure flow?” fits in a short explanation beside the estimate, keep it there. Add a separate destination only when buyers need a different task.
+
+A TEST FOR THE RESOURCE
+
+Assume each pot uses 0.25 liters a day. Six pots over seven days would require 10.5 liters at that rate. With 12 usable liters the estimate fits. Nine falls short. Exactly 10.5 leaves no margin. If a flow value is missing, return “unknown.” If the outlets differ, add their daily volumes before multiplying by days. A capacity estimate alone cannot establish that each plant will receive enough water.
+
+WHAT TO WATCH
+
+Have one renter try the estimate and choose a kit. If the person cannot tell whether the tank holds enough, fix that explanation before adding another article. Keep that usability test out of the sales numbers.
+
+Suppose one closed group yielded 120 qualified visits, 18 visits with a seller click, three approved sales, $36 in approved income and $6 in direct costs. The action rate is 15%. Contribution is $0.25 per visit, below the $0.30 target. Receiving only $24 in cash so far is a separate timing question.
+
+The next move is to check the cost of reaching those buyers and repeat the comparison with another mature group before expanding. An approved sale count alone does not answer the profit question.

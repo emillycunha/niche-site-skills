@@ -1,0 +1,45 @@
+NICHE SITE SKILLS
+Emilly Humphress
+
+COMECE AQUI
+
+Se você já instalou as skills, abra uma conversa e envie esta mensagem.
+
+“Use a skill niche-site-coach. Fale comigo em português e faça uma pergunta de cada vez.”
+
+Sem instalação, cole o conteúdo de Master-Prompt.txt desta pasta em uma conversa e peça respostas em português. Os arquivos estão em inglês. Escolha uma skill por vez.
+
+Para retomar o trabalho depois, guarde uma cópia privada do registro de cada projeto. Veja as instruções em project-context/START-HERE.txt.
+
+START HERE
+
+If you’ve installed the skills, say “Use niche-site-coach and ask me one question at a time.” You can also paste this folder’s Master-Prompt.txt into a fresh chat. The coach works on its own.
+
+Each folder contains a skill in SKILL.md and a copyable version in Master-Prompt.txt. Use one format at a time. Start with the coach if you’re unsure which folder to choose.
+
+CHOOSE YOUR STARTING POINT
+
+00    project-context
+      Keep one private record per site. Copy SKILL.md from that folder, then use SETUP. Check the proposed record before using APPLY. Save your approved copy and attach it next time with RESUME.
+
+01    validate-niche-idea
+      Check who buys, how you get paid and how many buyers you can reach. Take the decision and its limits to the launch interview.
+
+02    launch-niche-site
+      Plan a small release and check the path to payment. The folder includes an example and a 90-day tracker.
+
+03    existing-site-audit
+      Start here for a live site. Record a baseline, investigate a drop or check the results of a change. Save a dated copy of Audit-Record.txt.
+
+04    growth-and-content-strategy
+      Choose the next change and plan four weeks of work. Take an approved content brief to prepare-niche-content. If the problem lies elsewhere, use the recommended repair or test.
+
+Each of these five folders includes START-HERE.txt. Steps 1–3 also list the focused skills you can use for a single question.
+
+THE OPERATING LOOP
+
+Research → Validate → Build → Measure → Improve → Scale → Research
+
+Open The-Operating-Loop.png to see when to revisit research and validation. Expand only after the result holds up. Use UPDATE to propose changes to your project record, APPLY to accept selected changes and HANDOFF to carry your work into another chat.
+
+Keep identifying details, account information, source links and private agreements out of shared copies. Use redacted reports and short source IDs.
