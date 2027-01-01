@@ -19,7 +19,7 @@ Os arquivos estão em inglês. Você pode pedir as respostas em português. Se p
 Se você usa um agente compatível com skills, abra o terminal na pasta do seu projeto. Com Node.js 22.20 ou mais recente, rode o comando abaixo e selecione seu agente se o instalador perguntar.
 
 ```sh
-npx skills add emillycunha/niche-site-skills --skill '*'
+npx skills add emillycunha/niche-site-skills --skill "*"
 ```
 
 Para instalar só a coach, use `npx skills add emillycunha/niche-site-skills --skill niche-site-coach`.
